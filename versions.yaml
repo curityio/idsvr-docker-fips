@@ -9,9 +9,9 @@ versions:
     builds:
       linux-x86: 2
       linux-arm: 1
-  - version: "11.4.6"
-    commit: "b3b8d638cc"
+  - version: "11.4.7"
+    commit: "61d6647c34"
     builds:
-      linux-x86: 61
-      linux-arm: 39
+      linux-x86: 3
+      linux-arm: 1
 
