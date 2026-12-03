@@ -1,14 +1,14 @@
 versions:
-  - version: "11.6.4"
-    commit: "a09a535203"
+  - version: "11.6.5"
+    commit: "d5ed6cd966"
     builds:
-      linux-x86: 26
-      linux-arm: 23
-  - version: "11.5.4"
-    commit: "f7a4f478a6"
+      linux-x86: 28
+      linux-arm: 24
+  - version: "11.5.5"
+    commit: "8c155eb6c8"
     builds:
-      linux-x86: 36
-      linux-arm: 35
+      linux-x86: 2
+      linux-arm: 1
   - version: "11.4.6"
     commit: "b3b8d638cc"
     builds:
