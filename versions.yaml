@@ -1,4 +1,9 @@
 versions:
+  - version: "11.7.0"
+    commit: "4bcd01185c"
+    builds:
+      linux-x86: 15
+      linux-arm: 14
   - version: "11.6.5"
     commit: "d5ed6cd966"
     builds:
